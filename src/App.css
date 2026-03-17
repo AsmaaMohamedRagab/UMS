@@ -1,0 +1,90 @@
+.main-content {
+    margin-left: 250px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-content {
+    flex: 1;
+    overflow-y: auto;
+    width: auto;
+}
+
+.login-container {
+    background: linear-gradient(to right, #FEAF00, #F8D442);
+}
+
+.login-title {
+    border-left: #F8D442 6px solid;
+}
+
+.sidebarcontainer {
+    background-color: bisque;
+    width: auto;
+}
+
+.sidebarcontainer .sidebar-item :hover {
+    background-color: #F8D442 !important;
+}
+
+.sidebar-image {
+    width: 140px;
+    height: 130px;
+}
+
+.sidebarlogout {
+    margin-top: 50px;
+}
+
+.sidebartitle {
+    border-left: #FEAF00 5px solid;
+}
+
+.userlist-table{
+    overflow-x: hidden;
+}
+.userlist-image{
+    width: 25%;
+}
+.adduser-container {
+    background-color: #F8F8F8;
+}
+
+.profile-image {
+    position: absolute;
+    bottom: 270px;
+    left: 43%;
+    width: 100px;
+}
+
+.profile-form {
+    position: relative;
+}
+
+@media (min-width: 600px) and (max-width: 768px) {
+    .profile-image {
+        position: absolute;
+        bottom: 575px;
+        left: 40%;
+    }
+
+    .profile-form {
+        position: relative;
+    }
+
+   .userlist-table{
+    overflow-x: auto;
+   }
+   .userlist-image{
+    width:100%;
+   }
+   .userlist-td{
+    width: 100%;
+   }
+}
+
+
+.home-content {
+    background: linear-gradient(to bottom, #FEAF00, #F8D442);
+}
